@@ -3,68 +3,68 @@
   "regions": {
     "GeoRouting_America_North_GeoIP": {
       "source_regions": {
-        "GeoRouting_America_North_GeoIP": "a01fe92c56c636b17208a911ffc2fdd2cb635850d21a54d2269ce434f52d3060"
+        "GeoRouting_America_North_GeoIP": "dda593edd10b28306b624a534e5ab318bf450002e9208deb657141de7eec9f25"
       },
       "exact_coverage_verified": true,
-      "mrs_bytes": 506399,
-      "mrs_sha256": "a01fe92c56c636b17208a911ffc2fdd2cb635850d21a54d2269ce434f52d3060"
+      "mrs_bytes": 512703,
+      "mrs_sha256": "dda593edd10b28306b624a534e5ab318bf450002e9208deb657141de7eec9f25"
     },
     "GeoRouting_America_South_GeoIP": {
       "source_regions": {
-        "GeoRouting_America_South_GeoIP": "b23a1e5e8543cc6c4920d771e163b7791954aea544d4dd963eb8be90b35197dc"
+        "GeoRouting_America_South_GeoIP": "21f6f2d29844ff5024bf4a057895ac3bc4fba05a773bf543371b16357a490116"
       },
       "exact_coverage_verified": true,
-      "mrs_bytes": 131764,
-      "mrs_sha256": "b23a1e5e8543cc6c4920d771e163b7791954aea544d4dd963eb8be90b35197dc"
+      "mrs_bytes": 131336,
+      "mrs_sha256": "21f6f2d29844ff5024bf4a057895ac3bc4fba05a773bf543371b16357a490116"
     },
     "GeoRouting_Europe_West_GeoIP": {
       "source_regions": {
-        "GeoRouting_Europe_West_GeoIP": "84036b92684f274a5c9421d656488a2b62c5261282d88d363a5b976169fcccd7",
-        "GeoRouting_Europe_East_GeoIP": "b057def48c1ae4f9936a20b584c9ff13136567320aa323a4aa4187ef996c8f78"
+        "GeoRouting_Europe_West_GeoIP": "8d61a8527c96d0ba941082c00fc48f4e4f52ea7597363bbf0e69aeee25c4bd31",
+        "GeoRouting_Europe_East_GeoIP": "1b35cc5708bb007dd138d942451dc7d270a8b1b94008022c410ec5cea831009b"
       },
       "exact_coverage_verified": true,
-      "mrs_bytes": 473776,
-      "mrs_sha256": "d9785fc05873d99d1c4a7dace6bb2aba28078ea2950648423a897dafaae0062e"
+      "mrs_bytes": 479540,
+      "mrs_sha256": "a9a7cc528b2598143055e1bc0bc12ea16c466c0deba4d5160d91fc937a42a910"
     },
     "GeoRouting_Oceania_GeoIP": {
       "source_regions": {
-        "GeoRouting_Oceania_GeoIP": "1ece198074601bc4a693768510005d3d7e8c54ec831fcf2c6ba84d52b8ed3ec7",
-        "GeoRouting_Antarctic_GeoIP": "2635ada5907d8cd8b8909acad9a26cdccd6bf8d97997ef182b705ce3b01d321b"
+        "GeoRouting_Oceania_GeoIP": "8579a85296cdf12870e11371d0c5cf01ecb52ab7ed4184ecdc3c2854d3239bf3",
+        "GeoRouting_Antarctic_GeoIP": "53e917544ccc7ccb3f4e534325ffe66a060c0b68474a3b1996019a1f11a147c0"
       },
       "exact_coverage_verified": true,
-      "mrs_bytes": 99501,
-      "mrs_sha256": "4e23752109df920ff4155aba8dcff752e65f8236a9f3db9cd26739509ca72e89"
+      "mrs_bytes": 100257,
+      "mrs_sha256": "df892d373817cbeeb0a87c87a118b8065ef663dee6b8c65cd23c5c984b25dd72"
     },
     "GeoRouting_Asia_East_GeoIP": {
       "source_regions": {
-        "GeoRouting_Asia_East_GeoIP": "17b5e3d1a961ab37fa5a34d46261e499cbc2e372c8f19e8e986ff0e5092cde8a",
-        "GeoRouting_Asia_EastSouth_GeoIP": "75d93a0335745cb9ced0dfff87dbc492862836498149737f5814c8fb956a6e2b",
-        "GeoRouting_Asia_South_GeoIP": "138c96b115e0593056e2650ff8e4f0fdc903c5389f308ca510f8120f2207cc5e",
-        "GeoRouting_Asia_Central_GeoIP": "33ba005d79cdf1de65377e569ff0d113712f59acba6c20d8f22c7c1fc0b47cd0"
+        "GeoRouting_Asia_East_GeoIP": "09c22877c3effa259872a9842ad53f1aeb803caad5fb0892efc4f0a1b639bdc4",
+        "GeoRouting_Asia_EastSouth_GeoIP": "3b7041ab406713a17d75c529898a7fe8e70ae69e5f6be4f144399f1568eb8c71",
+        "GeoRouting_Asia_South_GeoIP": "c8f49ff812a1fdfcc906c18b6d28293e2fa244bf6259dd8a3c79c176e3579e70",
+        "GeoRouting_Asia_Central_GeoIP": "4f8ec3aa3c7803384b929458be27ef4c767423c37ee956fbb6ea41851d2f2044"
       },
       "exact_coverage_verified": true,
-      "mrs_bytes": 314810,
-      "mrs_sha256": "7230f63c8e9cd66bffc912c1f4a1fddc09000d5d5c7f11fd3ce601623a91b57e"
+      "mrs_bytes": 315784,
+      "mrs_sha256": "ff56aca3f20112244dd01c018d5ddf9c9308ca0ef3cd244e7c64d7eb8de8973b"
     },
     "GeoRouting_Asia_West_GeoIP": {
       "source_regions": {
-        "GeoRouting_Asia_West_GeoIP": "d9129eeaa637f18ede8199b8e753bbab7de225faf7dd0b2df58ca16ed6cee006"
+        "GeoRouting_Asia_West_GeoIP": "cfc9ece5f2a34dc058ec335c9e25b30b6b45b788ada388b1838b9fd58d0d50f4"
       },
       "exact_coverage_verified": true,
-      "mrs_bytes": 122594,
-      "mrs_sha256": "d9129eeaa637f18ede8199b8e753bbab7de225faf7dd0b2df58ca16ed6cee006"
+      "mrs_bytes": 122958,
+      "mrs_sha256": "cfc9ece5f2a34dc058ec335c9e25b30b6b45b788ada388b1838b9fd58d0d50f4"
     },
     "GeoRouting_Africa_North_GeoIP": {
       "source_regions": {
-        "GeoRouting_Africa_North_GeoIP": "a4fc311823c84146c8106114f2b9cbf7eb91503b41a457e44a389c34aeb5b767",
-        "GeoRouting_Africa_South_GeoIP": "edd0c3acd6271de39f80161622c64e4a31d54b5f3428d98050d4c5c6bea6b304",
-        "GeoRouting_Africa_West_GeoIP": "d40f865f34849df390dc96a1373d57ed2ebdaf2f6c81a38ff7ae5e951bf251de",
-        "GeoRouting_Africa_East_GeoIP": "225dc4546fcf2afde36cb5195a271632501b2cfca35cc2392de6b727921a38a7",
-        "GeoRouting_Africa_Central_GeoIP": "1fd400006b889af9dab4e6288d12beb37a7da7f94d797ab8fe84d34fdd900129"
+        "GeoRouting_Africa_North_GeoIP": "1f796188ca411d33c0018bb9f629ea48420c9d6aae0e79ae1001c6065ec0c456",
+        "GeoRouting_Africa_South_GeoIP": "99fbf984cad0264fcd1f15c14ec2507f7aa85d2a1e09cb4dfca43ef3495375f7",
+        "GeoRouting_Africa_West_GeoIP": "fd66724c685f23048ba403b2c0b8b0f3fd89de29dbceaf160732ce71ad5ead3e",
+        "GeoRouting_Africa_East_GeoIP": "8cb5b3fff6e56024cce259ce2fbb49254a48ce6efa83fffa18ffcd1b9f5f2284",
+        "GeoRouting_Africa_Central_GeoIP": "ffd36fab453338bdb074e54e6ad19036fce1ebfedf0a08ae3ef25ea88a7b8ea5"
       },
       "exact_coverage_verified": true,
-      "mrs_bytes": 72037,
-      "mrs_sha256": "be83a137be87b0aa250f541eb1e84204a3e9207f560386bfa1ca0b7d8cfeb5cf"
+      "mrs_bytes": 72266,
+      "mrs_sha256": "06de7fa608f15a10fb3c2a6f81d122ee2e66a873891ccc50087bebb2f6a19947"
     }
   },
   "providers": {
@@ -495,9 +495,9 @@
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.list",
       "behavior": "ipcidr",
       "format": "text",
-      "source_sha256": "f6b39dc8dcf094cdc06c7dc1ce07270f0987093a9d1323c7cb4e33951bf0fccc",
-      "mrs_bytes": 35242,
-      "mrs_sha256": "bd8ffc565af834076d031cb3318bcaae1cf244e8ee1d2511fba67b35acbea78d",
+      "source_sha256": "cca8c16f24296acc2fee56f8b862d1924193bd3f33cdc4eeb14f6b3e077c939d",
+      "mrs_bytes": 35500,
+      "mrs_sha256": "336e89a87a46817335b473f4b1abb12f126525fbfb7912199247d6592bebed73",
       "canonical_roundtrip_verified": true
     }
   }

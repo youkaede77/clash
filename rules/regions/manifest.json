@@ -1,6 +1,6 @@
 {
   "geoip_url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/geoip.dat",
-  "geoip_sha256": "d4ec4c5e5d5a38c1399964ea9fd8c94288426a3b31b483904b67819fc07f4466",
+  "geoip_sha256": "9dc8e7de8db8300ce27b606f4a30632265713d2f33bcc568c0d2c44c825c8687",
   "converter": "Mihomo Meta v1.19.32 linux amd64 with go1.26.8 Wed Sep 30 16:55:13 UTC 2026\nUse tags: with_gvisor",
   "zstd_window_bytes": 65536,
   "regions": {
@@ -50,10 +50,10 @@
       ],
       "mapping_url": "https://cdn.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@latest/GeoRouting_For_IP/GeoRouting_America_North_GeoIP.yaml",
       "mapping_sha256": "ffc308819d6deb19317dd4a29ce562e25b2e7de68c0e232b89e40bcc9ad56485",
-      "input_prefixes": 305877,
-      "merged_prefixes": 250744,
-      "mrs_bytes": 506399,
-      "mrs_sha256": "a01fe92c56c636b17208a911ffc2fdd2cb635850d21a54d2269ce434f52d3060",
+      "input_prefixes": 307449,
+      "merged_prefixes": 251517,
+      "mrs_bytes": 512703,
+      "mrs_sha256": "dda593edd10b28306b624a534e5ab318bf450002e9208deb657141de7eec9f25",
       "exact_coverage_verified": true
     },
     "GeoRouting_America_South_GeoIP": {
@@ -75,10 +75,10 @@
       ],
       "mapping_url": "https://cdn.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@latest/GeoRouting_For_IP/GeoRouting_America_South_GeoIP.yaml",
       "mapping_sha256": "d15f19b995bb081888cdc6989749c864e4c2598d5b29f8406e01014eca85eaa7",
-      "input_prefixes": 50339,
-      "merged_prefixes": 41310,
-      "mrs_bytes": 131764,
-      "mrs_sha256": "b23a1e5e8543cc6c4920d771e163b7791954aea544d4dd963eb8be90b35197dc",
+      "input_prefixes": 50938,
+      "merged_prefixes": 41872,
+      "mrs_bytes": 131336,
+      "mrs_sha256": "21f6f2d29844ff5024bf4a057895ac3bc4fba05a773bf543371b16357a490116",
       "exact_coverage_verified": true
     },
     "GeoRouting_Europe_West_GeoIP": {
@@ -119,10 +119,10 @@
       ],
       "mapping_url": "https://cdn.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@latest/GeoRouting_For_IP/GeoRouting_Europe_West_GeoIP.yaml",
       "mapping_sha256": "77c5d3d2f3fe0d4f7431c0b187421df4f9855ca590cedf1cda4b5b3020dd9a8e",
-      "input_prefixes": 392385,
-      "merged_prefixes": 206626,
-      "mrs_bytes": 483106,
-      "mrs_sha256": "84036b92684f274a5c9421d656488a2b62c5261282d88d363a5b976169fcccd7",
+      "input_prefixes": 396349,
+      "merged_prefixes": 210963,
+      "mrs_bytes": 493346,
+      "mrs_sha256": "8d61a8527c96d0ba941082c00fc48f4e4f52ea7597363bbf0e69aeee25c4bd31",
       "exact_coverage_verified": true
     },
     "GeoRouting_Europe_East_GeoIP": {
@@ -151,10 +151,10 @@
       ],
       "mapping_url": "https://cdn.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@latest/GeoRouting_For_IP/GeoRouting_Europe_East_GeoIP.yaml",
       "mapping_sha256": "9a7e78742f3cd7573a161c4d651784f06c1cbef36fab5ccd739d747e79109df3",
-      "input_prefixes": 82699,
-      "merged_prefixes": 70296,
-      "mrs_bytes": 249249,
-      "mrs_sha256": "b057def48c1ae4f9936a20b584c9ff13136567320aa323a4aa4187ef996c8f78",
+      "input_prefixes": 82948,
+      "merged_prefixes": 70515,
+      "mrs_bytes": 250250,
+      "mrs_sha256": "1b35cc5708bb007dd138d942451dc7d270a8b1b94008022c410ec5cea831009b",
       "exact_coverage_verified": true
     },
     "GeoRouting_Oceania_GeoIP": {
@@ -190,10 +190,10 @@
       ],
       "mapping_url": "https://cdn.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@latest/GeoRouting_For_IP/GeoRouting_Oceania_GeoIP.yaml",
       "mapping_sha256": "5c9c0a3a3d51f90dba6123e6fa02ad5403bc220dd67e085a9179a3feb5b663c3",
-      "input_prefixes": 26072,
-      "merged_prefixes": 23820,
-      "mrs_bytes": 96117,
-      "mrs_sha256": "1ece198074601bc4a693768510005d3d7e8c54ec831fcf2c6ba84d52b8ed3ec7",
+      "input_prefixes": 26203,
+      "merged_prefixes": 23916,
+      "mrs_bytes": 96625,
+      "mrs_sha256": "8579a85296cdf12870e11371d0c5cf01ecb52ab7ed4184ecdc3c2854d3239bf3",
       "exact_coverage_verified": true
     },
     "GeoRouting_Antarctic_GeoIP": {
@@ -204,10 +204,10 @@
       ],
       "mapping_url": "https://cdn.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@latest/GeoRouting_For_IP/GeoRouting_Antarctica_GeoIP.yaml",
       "mapping_sha256": "12f98ebff3cae25e634a8e4a18feb34c91aa1269a99dcfd854d4addb72d613be",
-      "input_prefixes": 863,
-      "merged_prefixes": 863,
-      "mrs_bytes": 3802,
-      "mrs_sha256": "2635ada5907d8cd8b8909acad9a26cdccd6bf8d97997ef182b705ce3b01d321b",
+      "input_prefixes": 856,
+      "merged_prefixes": 856,
+      "mrs_bytes": 3778,
+      "mrs_sha256": "53e917544ccc7ccb3f4e534325ffe66a060c0b68474a3b1996019a1f11a147c0",
       "exact_coverage_verified": true
     },
     "GeoRouting_Asia_East_GeoIP": {
@@ -222,10 +222,10 @@
       ],
       "mapping_url": "https://cdn.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@latest/GeoRouting_For_IP/GeoRouting_Asia_East_GeoIP.yaml",
       "mapping_sha256": "704889fd6d3df036e4668e4edcb5c008915c58f836e96593ea43043cb7ea9232",
-      "input_prefixes": 46261,
-      "merged_prefixes": 41922,
-      "mrs_bytes": 166027,
-      "mrs_sha256": "17b5e3d1a961ab37fa5a34d46261e499cbc2e372c8f19e8e986ff0e5092cde8a",
+      "input_prefixes": 46529,
+      "merged_prefixes": 42183,
+      "mrs_bytes": 169165,
+      "mrs_sha256": "09c22877c3effa259872a9842ad53f1aeb803caad5fb0892efc4f0a1b639bdc4",
       "exact_coverage_verified": true
     },
     "GeoRouting_Asia_EastSouth_GeoIP": {
@@ -244,10 +244,10 @@
       ],
       "mapping_url": "https://cdn.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@latest/GeoRouting_For_IP/GeoRouting_Asia_EastSouth_GeoIP.yaml",
       "mapping_sha256": "1e6a51b4238746bbc89af80da877dea8da9247987c68c12b1b081a7a1d4da777",
-      "input_prefixes": 42811,
-      "merged_prefixes": 38977,
-      "mrs_bytes": 156516,
-      "mrs_sha256": "75d93a0335745cb9ced0dfff87dbc492862836498149737f5814c8fb956a6e2b",
+      "input_prefixes": 45794,
+      "merged_prefixes": 41961,
+      "mrs_bytes": 158321,
+      "mrs_sha256": "3b7041ab406713a17d75c529898a7fe8e70ae69e5f6be4f144399f1568eb8c71",
       "exact_coverage_verified": true
     },
     "GeoRouting_Asia_South_GeoIP": {
@@ -264,10 +264,10 @@
       ],
       "mapping_url": "https://cdn.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@latest/GeoRouting_For_IP/GeoRouting_Asia_South_GeoIP.yaml",
       "mapping_sha256": "901a2c7c78bbb9775db08dbe0c7837360bbcd67b56803fee68c78265ff8b4f75",
-      "input_prefixes": 31815,
-      "merged_prefixes": 30388,
-      "mrs_bytes": 114409,
-      "mrs_sha256": "138c96b115e0593056e2650ff8e4f0fdc903c5389f308ca510f8120f2207cc5e",
+      "input_prefixes": 32171,
+      "merged_prefixes": 30746,
+      "mrs_bytes": 114548,
+      "mrs_sha256": "c8f49ff812a1fdfcc906c18b6d28293e2fa244bf6259dd8a3c79c176e3579e70",
       "exact_coverage_verified": true
     },
     "GeoRouting_Asia_Central_GeoIP": {
@@ -280,10 +280,10 @@
       ],
       "mapping_url": "https://cdn.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@latest/GeoRouting_For_IP/GeoRouting_Asia_Central_GeoIP.yaml",
       "mapping_sha256": "2dc89d8c2055505f898191dd2fdb8f3cf599ccc9bfcdb920a0573ecff8bb613f",
-      "input_prefixes": 4011,
-      "merged_prefixes": 3931,
-      "mrs_bytes": 20479,
-      "mrs_sha256": "33ba005d79cdf1de65377e569ff0d113712f59acba6c20d8f22c7c1fc0b47cd0",
+      "input_prefixes": 4063,
+      "merged_prefixes": 3989,
+      "mrs_bytes": 20971,
+      "mrs_sha256": "4f8ec3aa3c7803384b929458be27ef4c767423c37ee956fbb6ea41851d2f2044",
       "exact_coverage_verified": true
     },
     "GeoRouting_Asia_West_GeoIP": {
@@ -309,10 +309,10 @@
       ],
       "mapping_url": "https://cdn.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@latest/GeoRouting_For_IP/GeoRouting_Asia_West_GeoIP.yaml",
       "mapping_sha256": "4dbe1262c0db827dcc8578fe58ead6b4460c6f02096c546be3550c79f68b341c",
-      "input_prefixes": 30948,
-      "merged_prefixes": 29561,
-      "mrs_bytes": 122594,
-      "mrs_sha256": "d9129eeaa637f18ede8199b8e753bbab7de225faf7dd0b2df58ca16ed6cee006",
+      "input_prefixes": 31399,
+      "merged_prefixes": 29975,
+      "mrs_bytes": 122958,
+      "mrs_sha256": "cfc9ece5f2a34dc058ec335c9e25b30b6b45b788ada388b1838b9fd58d0d50f4",
       "exact_coverage_verified": true
     },
     "GeoRouting_Africa_North_GeoIP": {
@@ -327,10 +327,10 @@
       ],
       "mapping_url": "https://cdn.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@latest/GeoRouting_For_IP/GeoRouting_Africa_North_GeoIP.yaml",
       "mapping_sha256": "873986b320cdeb592e0d84591f85d30f0e411b809b03a50158214c4d5eb2e43f",
-      "input_prefixes": 2953,
-      "merged_prefixes": 2882,
-      "mrs_bytes": 12659,
-      "mrs_sha256": "a4fc311823c84146c8106114f2b9cbf7eb91503b41a457e44a389c34aeb5b767",
+      "input_prefixes": 3018,
+      "merged_prefixes": 2949,
+      "mrs_bytes": 12901,
+      "mrs_sha256": "1f796188ca411d33c0018bb9f629ea48420c9d6aae0e79ae1001c6065ec0c456",
       "exact_coverage_verified": true
     },
     "GeoRouting_Africa_South_GeoIP": {
@@ -345,10 +345,10 @@
       ],
       "mapping_url": "https://cdn.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@latest/GeoRouting_For_IP/GeoRouting_Africa_South_GeoIP.yaml",
       "mapping_sha256": "8cb403b5f319a45c907fef3b9d9851e3c5bb1e367c9be6b36fb930a535ae7905",
-      "input_prefixes": 6907,
-      "merged_prefixes": 6758,
-      "mrs_bytes": 27220,
-      "mrs_sha256": "edd0c3acd6271de39f80161622c64e4a31d54b5f3428d98050d4c5c6bea6b304",
+      "input_prefixes": 6989,
+      "merged_prefixes": 6845,
+      "mrs_bytes": 27794,
+      "mrs_sha256": "99fbf984cad0264fcd1f15c14ec2507f7aa85d2a1e09cb4dfca43ef3495375f7",
       "exact_coverage_verified": true
     },
     "GeoRouting_Africa_West_GeoIP": {
@@ -372,10 +372,10 @@
       ],
       "mapping_url": "https://cdn.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@latest/GeoRouting_For_IP/GeoRouting_Africa_West_GeoIP.yaml",
       "mapping_sha256": "58684b01103af5084fc1fbf2849ab774ec47adf4b0f899b1b360d8bee537227b",
-      "input_prefixes": 4981,
-      "merged_prefixes": 4663,
-      "mrs_bytes": 19476,
-      "mrs_sha256": "d40f865f34849df390dc96a1373d57ed2ebdaf2f6c81a38ff7ae5e951bf251de",
+      "input_prefixes": 5155,
+      "merged_prefixes": 4826,
+      "mrs_bytes": 20058,
+      "mrs_sha256": "fd66724c685f23048ba403b2c0b8b0f3fd89de29dbceaf160732ce71ad5ead3e",
       "exact_coverage_verified": true
     },
     "GeoRouting_Africa_East_GeoIP": {
@@ -402,10 +402,10 @@
       ],
       "mapping_url": "https://cdn.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@latest/GeoRouting_For_IP/GeoRouting_Africa_East_GeoIP.yaml",
       "mapping_sha256": "6c9e2a78f3613d19d3c8784b5be6d9cc1850283b3ff90024e0e193dd7e757d1a",
-      "input_prefixes": 10194,
-      "merged_prefixes": 9484,
-      "mrs_bytes": 33594,
-      "mrs_sha256": "225dc4546fcf2afde36cb5195a271632501b2cfca35cc2392de6b727921a38a7",
+      "input_prefixes": 10548,
+      "merged_prefixes": 9706,
+      "mrs_bytes": 33940,
+      "mrs_sha256": "8cb5b3fff6e56024cce259ce2fbb49254a48ce6efa83fffa18ffcd1b9f5f2284",
       "exact_coverage_verified": true
     },
     "GeoRouting_Africa_Central_GeoIP": {
@@ -422,10 +422,10 @@
       ],
       "mapping_url": "https://cdn.jsdelivr.net/gh/Accademia/Additional_Rule_For_Clash@latest/GeoRouting_For_IP/GeoRouting_Africa_Central_GeoIP.yaml",
       "mapping_sha256": "2bd845f36ff3b15374127a406409cb34187a7f77c0a9437e964fab909246d92e",
-      "input_prefixes": 2126,
-      "merged_prefixes": 2009,
-      "mrs_bytes": 8849,
-      "mrs_sha256": "1fd400006b889af9dab4e6288d12beb37a7da7f94d797ab8fe84d34fdd900129",
+      "input_prefixes": 2215,
+      "merged_prefixes": 2080,
+      "mrs_bytes": 9075,
+      "mrs_sha256": "ffd36fab453338bdb074e54e6ad19036fce1ebfedf0a08ae3ef25ea88a7b8ea5",
       "exact_coverage_verified": true
     }
   }
